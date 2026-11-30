@@ -46,6 +46,7 @@ test("server-renders Gang Yang's academic portfolio", async () => {
   assert.match(html, /VLALagBench: Understanding When and Why VLA Inference Latency Matters/);
   assert.match(html, /assets\/images\/robocolosseum-figure\.webp/);
   assert.match(html, /assets\/images\/vlalagbench-figure\.webp/);
+  assert.match(html, /href="https:\/\/arxiv\.org\/abs\/2611\.37509"/);
   assert.match(html, /href="https:\/\/arxiv\.org\/abs\/2611\.02497"/);
   assert.match(html, /href="https:\/\/arxiv\.org\/abs\/2611\.03103"/);
   assert.match(html, /href="https:\/\/robocolosseum\.ai\/"/);

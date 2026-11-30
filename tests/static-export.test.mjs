@@ -49,7 +49,8 @@ test("exports Gang Yang's academic portfolio for GitHub Pages", async () => {
   const thirdPublication = publicationsHtml.split('<article class="publication">')[3];
   assert.match(thirdPublication, /How Much Has Embodied AI Progressed\?/);
   assert.match(thirdPublication, /src="\/assets\/images\/embodied-ai-progress-fig1\.webp"/);
-  assert.match(thirdPublication, /<span class="resource-label">PAPER<\/span>/);
+  assert.match(thirdPublication, /ARXIV PREPRINT/);
+  assert.match(thirdPublication, /href="https:\/\/arxiv\.org\/abs\/2611\.37509"[^>]*>PAPER\b/);
   assert.match(thirdPublication, /href="https:\/\/lalayang123456-ctrl\.github\.io\/roboelo-web\/"[^>]*>WEBSITE\b/);
   assert.match(thirdPublication, /<p class="publication-note">\* Equal contribution · † Corresponding author<\/p>/);
 

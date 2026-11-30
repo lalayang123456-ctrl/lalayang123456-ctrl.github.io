@@ -53,12 +53,12 @@ const publications = [
     additionalResources: [],
   },
   {
-    venue: "PREPRINT",
+    venue: "ARXIV PREPRINT",
     title: "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
     authors:
       "Gang Yang*, Nigel Jian Wei Goh*, Shuo Sun†, Christina Dao Wen Lee, Xinru Wang, Alok Prakash, Chee Leong Teo, Marcelo H. Ang Jr., Thomas W. Malone",
     note: "* Equal contribution · † Corresponding author",
-    href: null,
+    href: "https://arxiv.org/abs/2611.37509",
     showPaper: true,
     image: "/assets/images/embodied-ai-progress-fig1.webp",
     imageAlt: "Figure 1. Robot policy capability and benchmark task difficulty on a common Elo scale",
