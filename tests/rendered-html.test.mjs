@@ -46,6 +46,8 @@ test("server-renders Gang Yang's academic portfolio", async () => {
   assert.match(html, /VLALagBench: Understanding When and Why VLA Inference Latency Matters/);
   assert.match(html, /assets\/images\/robocolosseum-figure\.webp/);
   assert.match(html, /assets\/images\/vlalagbench-figure\.webp/);
+  assert.match(html, /href="https:\/\/arxiv\.org\/abs\/2612\.09755"/);
+  assert.match(html, /href="https:\/\/github\.com\/lalayang123456-ctrl\/cityloop"/);
   assert.match(html, /href="https:\/\/arxiv\.org\/abs\/2611\.37509"/);
   assert.match(html, /href="https:\/\/arxiv\.org\/abs\/2611\.02497"/);
   assert.match(html, /href="https:\/\/arxiv\.org\/abs\/2611\.03103"/);
@@ -61,7 +63,7 @@ test("server-renders Gang Yang's academic portfolio", async () => {
   assert.match(html, /<span>Robot Evaluation &amp; Benchmarking<\/span>/);
   assert.match(html, /Our <a href="https:\/\/robocolosseum\.ai\/"[^>]*>RoboColosseum<\/a> is now open! Submit your policy and see where it ranks on real robots\./);
   assert.match(html, /href="https:\/\/drive\.google\.com\/file\/d\/1-VkwN83FM33FkVEFDZYl_CUZkbqBcApU\/view\?usp=sharing"/);
-  assert.match(html, /href="https:\/\/drive\.google\.com\/file\/d\/1Dygww9mM7rm8daEqCgXXLXIrhRxDZFSh\/view"/);
+  assert.doesNotMatch(html, /1Dygww9mM7rm8daEqCgXXLXIrhRxDZFSh/);
   assert.match(html, /href="https:\/\/github\.com\/lalayang123456-ctrl\/WalkerBench"/);
   assert.match(html, /href="https:\/\/www\.youtube\.com\/watch\?v=GBDFQY9WLPo"/);
   assert.doesNotMatch(html, />POSTER</);

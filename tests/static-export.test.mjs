@@ -33,7 +33,7 @@ test("exports Gang Yang's academic portfolio for GitHub Pages", async () => {
   assert.match(html, /CityLoop: Sandbox for Tool-Grounded Urban Navigation/);
   assert.match(html, /UNDER REVIEW/);
   assert.match(html, /href="https:\/\/drive\.google\.com\/file\/d\/1-VkwN83FM33FkVEFDZYl_CUZkbqBcApU\/view\?usp=sharing"/);
-  assert.match(html, /href="https:\/\/drive\.google\.com\/file\/d\/1Dygww9mM7rm8daEqCgXXLXIrhRxDZFSh\/view"/);
+  assert.doesNotMatch(html, /1Dygww9mM7rm8daEqCgXXLXIrhRxDZFSh/);
   assert.match(html, /href="https:\/\/media\.eventhosts\.cc\/Conferences\/ECCV2026\/pdfs\/11135\.pdf"/);
   assert.match(html, /href="https:\/\/github\.com\/lalayang123456-ctrl\/WalkerBench"/);
   assert.match(html, /href="https:\/\/www\.youtube\.com\/watch\?v=GBDFQY9WLPo"/);
@@ -45,6 +45,13 @@ test("exports Gang Yang's academic portfolio for GitHub Pages", async () => {
   const educationStart = html.indexOf('<section class="content-section" id="education">');
   const publicationsHtml = html.slice(publicationsStart, educationStart);
   assert.ok(publicationsHtml.indexOf("CityLoop: Sandbox") < publicationsHtml.indexOf("Forest Remix:"));
+
+  const secondPublication = publicationsHtml.split('<article class="publication">')[2];
+  assert.match(secondPublication, /CityLoop: Sandbox for Tool-Grounded Urban Navigation/);
+  assert.match(secondPublication, /UNDER REVIEW/);
+  assert.match(secondPublication, /href="https:\/\/arxiv\.org\/abs\/2612\.09755"[^>]*>PAPER\b/);
+  assert.match(secondPublication, /href="https:\/\/github\.com\/lalayang123456-ctrl\/cityloop"[^>]*>CODE\b/);
+  assert.match(secondPublication.replace(/<[^>]*>/g, ""), /Gang Yang,\s*Zhiqi Ge,\s*Ziyang Pan,\s*Juncheng Li,\s*Qizhou Wang,\s*Siliang Tang/);
 
   const thirdPublication = publicationsHtml.split('<article class="publication">')[3];
   assert.match(thirdPublication, /How Much Has Embodied AI Progressed\?/);

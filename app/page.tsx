@@ -44,13 +44,15 @@ const publications = [
   {
     venue: "UNDER REVIEW",
     title: "CityLoop: Sandbox for Tool-Grounded Urban Navigation",
-    authors: "Gang Yang, et al.",
+    authors: "Gang Yang, Zhiqi Ge, Ziyang Pan, Juncheng Li, Qizhou Wang, Siliang Tang",
     note: null,
-    href: "https://drive.google.com/file/d/1Dygww9mM7rm8daEqCgXXLXIrhRxDZFSh/view",
+    href: "https://arxiv.org/abs/2612.09755",
     showPaper: true,
     image: "/assets/images/cityloop-detail.webp",
     imageAlt: "CityLoop sandbox and RouteGround closed-loop system overview",
-    additionalResources: [],
+    additionalResources: [
+      { label: "CODE", href: "https://github.com/lalayang123456-ctrl/cityloop" },
+    ],
   },
   {
     venue: "ARXIV PREPRINT",
