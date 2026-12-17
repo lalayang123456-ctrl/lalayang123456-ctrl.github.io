@@ -14,7 +14,8 @@ test("exports Gang Yang's academic portfolio for GitHub Pages", async () => {
   const introHtml = html.match(/<div class="hero-intro"><p>(.*?)<\/p>/)?.[1];
   assert.match(introHtml, /href="https:\/\/arc\.nus\.edu\.sg\/"[^>]*>Advanced Robotics Centre<\/a>/);
   const intro = introHtml.replace(/<[^>]*>/g, "");
-  assert.match(intro, /I work at MagicLab under the supervision of Prof\. Jiafei Duan and at the Advanced Robotics Centre under the supervision of Prof\. Teo Chee Leong and collaborate with Dr\. Shuo Sun\.$/);
+  assert.match(intro, /I work at MagicLab under the supervision of Prof\. Jiafei Duan and at the Advanced Robotics Centre under the supervision of Prof\. Teo Chee Leong and collaborate with Dr\. Shuo Sun\. Previously, I collaborated with Prof\. Siliang Tang at Zhejiang University\.$/);
+  assert.match(introHtml, /href="https:\/\/person\.zju\.edu\.cn\/en\/siliang"[^>]*>Prof\. Siliang Tang<\/a>/);
   assert.match(html, /Publications/);
   assert.match(html, /Research Projects/);
   assert.match(html, /Professional Experience/);
@@ -32,6 +33,8 @@ test("exports Gang Yang's academic portfolio for GitHub Pages", async () => {
   assert.match(html, /assets\/images\/forest-remix-figure\.png/);
   assert.match(html, /CityLoop: Sandbox for Tool-Grounded Urban Navigation/);
   assert.match(html, /UNDER REVIEW/);
+  assert.match(html, /CityLoop was accepted to ICLR 2027\./);
+  assert.match(html, /CityLoop \(ICLR 2027\)/);
   assert.match(html, /href="https:\/\/drive\.google\.com\/file\/d\/1-VkwN83FM33FkVEFDZYl_CUZkbqBcApU\/view\?usp=sharing"/);
   assert.doesNotMatch(html, /1Dygww9mM7rm8daEqCgXXLXIrhRxDZFSh/);
   assert.match(html, /href="https:\/\/media\.eventhosts\.cc\/Conferences\/ECCV2026\/pdfs\/11135\.pdf"/);
@@ -48,7 +51,8 @@ test("exports Gang Yang's academic portfolio for GitHub Pages", async () => {
 
   const secondPublication = publicationsHtml.split('<article class="publication">')[2];
   assert.match(secondPublication, /CityLoop: Sandbox for Tool-Grounded Urban Navigation/);
-  assert.match(secondPublication, /UNDER REVIEW/);
+  assert.match(secondPublication, /ICLR 2027/);
+  assert.doesNotMatch(secondPublication, /UNDER REVIEW/);
   assert.match(secondPublication, /href="https:\/\/arxiv\.org\/abs\/2612\.09755"[^>]*>PAPER\b/);
   assert.match(secondPublication, /href="https:\/\/github\.com\/lalayang123456-ctrl\/cityloop"[^>]*>CODE\b/);
   assert.match(secondPublication.replace(/<[^>]*>/g, ""), /Gang Yang,\s*Zhiqi Ge,\s*Ziyang Pan,\s*Juncheng Li,\s*Qizhou Wang,\s*Siliang Tang/);

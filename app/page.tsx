@@ -7,6 +7,10 @@ const selfName = "Gang Yang";
 
 const news = [
   {
+    date: "DEC 2026",
+    text: "CityLoop was accepted to ICLR 2027.",
+  },
+  {
     date: "NOV 2026",
     text: "Our RoboColosseum is now open! Submit your policy and see where it ranks on real robots.",
     link: { label: "RoboColosseum", href: "https://robocolosseum.ai/" },
@@ -42,7 +46,7 @@ const publications = [
     ],
   },
   {
-    venue: "UNDER REVIEW",
+    venue: "ICLR 2027",
     title: "CityLoop: Sandbox for Tool-Grounded Urban Navigation",
     authors: "Gang Yang, Zhiqi Ge, Ziyang Pan, Juncheng Li, Qizhou Wang, Siliang Tang",
     note: null,
@@ -239,7 +243,7 @@ const experience = [
       "Led the development of a closed-loop humanoid robot navigation system for natural-language-driven, long-horizon navigation in open environments, integrating maps and external tools, first-person visual perception, and vision-language model decision-making across online environments, 2D Gaussian Splatting (2DGS) simulation, and deployment on a Unitree G1 robot.",
       "To address spatial-state forgetting during long-horizon operation and inconsistent decisions under noisy observations, developed explicit spatial memory and active perception mechanisms together with tool–vision conflict training, improving navigation decision accuracy under medium noise from 24.9% to 59.0%.",
       "Built a data-generation and closed-loop evaluation pipeline that continuously produces navigation tasks, trajectories, and perturbed scenarios, enabling rapid iteration of navigation policies across online maps and 2DGS simulation while reducing the cost of real-robot validation.",
-      "Completed long-distance zero-shot navigation in real urban environments on the Unitree G1; parts of this work contributed to WalkerBench (ECCV 2026) and CityLoop (under review).",
+      "Completed long-distance zero-shot navigation in real urban environments on the Unitree G1; parts of this work contributed to WalkerBench (ECCV 2026) and CityLoop (ICLR 2027).",
     ],
     accent: "red",
   },
@@ -361,6 +365,8 @@ export default function Home() {
               <a href="https://arc.nus.edu.sg/" target="_blank" rel="noreferrer">Advanced Robotics Centre</a> under the supervision of{" "}
               <a href="https://cde.nus.edu.sg/me/staff/teo-chee-leong/" target="_blank" rel="noreferrer">Prof. Teo Chee Leong</a> and collaborate with{" "}
               <a href="https://m3s.mit.edu/our-team/shuo-sun" target="_blank" rel="noreferrer">Dr. Shuo Sun</a>.
+              Previously, I collaborated with{" "}
+              <a href="https://person.zju.edu.cn/en/siliang" target="_blank" rel="noreferrer">Prof. Siliang Tang</a> at Zhejiang University.
             </p>
             <p>
               My research sits at the intersection of embodied AI, vision-language navigation, spatial intelligence, vision-language-action models, and real-world robot evaluation.

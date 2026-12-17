@@ -61,6 +61,7 @@ test("server-renders Gang Yang's academic portfolio", async () => {
   assert.match(html, /EMBODIED AI \/ VLN \/ VLA/);
   assert.match(html, /vision-language navigation, spatial intelligence, vision-language-action models, and real-world robot evaluation/);
   assert.match(html, /<span>Robot Evaluation &amp; Benchmarking<\/span>/);
+  assert.match(html, /CityLoop was accepted to ICLR 2027\./);
   assert.match(html, /Our <a href="https:\/\/robocolosseum\.ai\/"[^>]*>RoboColosseum<\/a> is now open! Submit your policy and see where it ranks on real robots\./);
   assert.match(html, /href="https:\/\/drive\.google\.com\/file\/d\/1-VkwN83FM33FkVEFDZYl_CUZkbqBcApU\/view\?usp=sharing"/);
   assert.doesNotMatch(html, /1Dygww9mM7rm8daEqCgXXLXIrhRxDZFSh/);
